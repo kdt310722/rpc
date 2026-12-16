@@ -44,7 +44,7 @@
     },
     "dependencies": {
         "@kdt310722/utils": "^0.0.19",
-        "ws": "^8.23.2"
+        "ws": "^8.23.3"
     },
     "devDependencies": {
         "@commitlint/cli": "^21.3.0",
